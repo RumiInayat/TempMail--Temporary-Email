@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>QuickMail - Free Temporary Email Service | Disposable Email Generator</title>
+    <meta name="title" content="QuickMail - Free Temporary Email Service | Disposable Email Generator">
+    <meta name="description" content="Generate free temporary email addresses instantly. Secure, fast disposable email service with auto-expiry. No registration required. Perfect for online privacy and spam protection.">
+    <meta name="keywords" content="temporary email, disposable email, fake email, temp mail, email generator, privacy email, spam protection, anonymous email, throwaway email">
+    <meta name="author" content="QuickMail">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://quickmail.app/">
+    <meta property="og:title" content="QuickMail - Free Temporary Email Service">
+    <meta property="og:description" content="Generate free temporary email addresses instantly. Secure, fast disposable email service with auto-expiry. No registration required.">
+    <meta property="og:image" content="https://quickmail.app/og-image.png">
+    <meta property="og:site_name" content="QuickMail">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://quickmail.app/">
+    <meta property="twitter:title" content="QuickMail - Free Temporary Email Service">
+    <meta property="twitter:description" content="Generate free temporary email addresses instantly. Secure, fast disposable email service with auto-expiry.">
+    <meta property="twitter:image" content="https://quickmail.app/twitter-image.png">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="theme-color" content="#4F46E5">
+    <meta name="msapplication-TileColor" content="#4F46E5">
+    <meta name="application-name" content="QuickMail">
+    <meta name="apple-mobile-web-app-title" content="QuickMail">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://quickmail.app/">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234F46E5'><path d='M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z'/><path d='M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z'/></svg>">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "QuickMail",
+        "description": "Free temporary email service for generating disposable email addresses",
+        "url": "https://quickmail.app",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Web Browser",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "featureList": [
+            "Generate temporary email addresses",
+            "Auto-expiring emails",
+            "No registration required",
+            "Spam protection",
+            "Privacy protection"
+        ]
+    }
+    </script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 min-h-screen">
+    <div id="appContainer" class="w-full bg-gray-800 shadow-2xl transition-colors duration-300">
+        <div class="p-6">
+            <header class="flex justify-between items-center mb-8">
+                <div class="flex items-center gap-3 flex-1 justify-center">
+                    <svg class="w-10 h-10 text-blue-500" fill="currentColor" viewBox="0 0 24 24" aria-label="QuickMail Logo">
+                        <path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z"/>
+                        <path d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z"/>
+                    </svg>
+                    <h1 class="text-4xl font-bold text-white">QuickMail</h1>
+                </div>
+                <div class="flex items-center gap-3">
+                    <button id="installBtn" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm transition-colors hidden" aria-label="Install QuickMail app">
+                        <svg class="w-4 h-4 inline mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                        Install
+                    </button>
+                    <button id="themeToggle" class="bg-gray-700 hover:bg-gray-600 p-3 rounded-lg transition-colors" aria-label="Toggle theme">
+                        <svg id="sunIcon" class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path>
+                        </svg>
+                        <svg id="moonIcon" class="w-5 h-5 text-blue-400 hidden" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </header>
+            
+            <main>
+                <section class="mb-8 text-center">
+                    <div class="flex justify-center items-center gap-4 mb-4">
+                        <button id="generateBtn" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-colors" aria-label="Generate new temporary email">Generate New Email</button>
+                        <div id="timer" class="relative w-20 h-20 hidden" aria-label="Email expiry timer">
+                            <svg class="w-20 h-20 transform -rotate-90" viewBox="0 0 36 36" aria-hidden="true">
+                                <path class="text-gray-600" stroke="currentColor" stroke-width="2" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+                                <path id="timerProgress" class="text-yellow-400" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="100, 100" stroke-dashoffset="0" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <span id="timerText" class="text-yellow-400 font-bold text-sm">10:00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="emailDisplay" class="mt-4 max-w-2xl mx-auto hidden">
+                        <div class="bg-gray-700 border border-gray-600 rounded-lg p-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex-1">
+                                    <div class="text-green-400 text-sm font-medium mb-1">Your Temporary Email</div>
+                                    <div id="emailText" class="text-white text-lg font-mono break-all select-all" role="textbox" aria-label="Generated temporary email address"></div>
+                                </div>
+                                <button id="copyBtn" class="ml-4 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm transition-colors flex items-center gap-2" aria-label="Copy email to clipboard">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                    </svg>
+                                    Copy
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="border-t border-gray-600 pt-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h2 class="text-2xl font-semibold text-white">Inbox</h2>
+                        <div class="flex items-center gap-3">
+                            <span id="refreshTimer" class="text-sm text-gray-400 font-mono hidden" aria-label="Auto-refresh countdown">5s</span>
+                            <button id="refreshBtn" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm transition-colors" aria-label="Refresh inbox">Refresh</button>
+                        </div>
+                    </div>
+                    <div id="emailList" class="space-y-3" role="list" aria-label="Email messages"></div>
+                </section>
+            </main>
+        </div>
+
+        <footer id="footer" class="border-t border-gray-600 mt-8 py-6">
+            <div class="text-center">
+                <p class="text-gray-400 text-sm mb-2">QuickMail - Temporary Email Service</p>
+                <p class="text-gray-500 text-xs">Secure • Fast • No Registration Required</p>
+                <div class="flex justify-center items-center gap-4 mt-3 text-xs text-gray-500">
+                    <span>Powered by Mail.tm API</span>
+                    <span>•</span>
+                    <span>Auto-expires every 10 minutes</span>
+                </div>
+            </div>
+        </footer>
+
+        <div id="emailModal" class="fixed inset-0 bg-black bg-opacity-75 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="bg-gray-800 rounded-lg w-full max-w-4xl max-h-[90vh] overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 id="modalTitle" class="text-xl font-semibold text-white">Email Content</h3>
+                        <button class="close text-gray-400 hover:text-white text-3xl" aria-label="Close email modal">&times;</button>
+                    </div>
+                    <div id="emailContent" class="text-gray-300"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // PWA Install functionality
+        let deferredPrompt;
+        const installBtn = document.getElementById('installBtn');
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            installBtn.classList.remove('hidden');
+        });
+
+        installBtn.addEventListener('click', async () => {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                const { outcome } = await deferredPrompt.userChoice;
+                deferredPrompt = null;
+                installBtn.classList.add('hidden');
+            }
+        });
+
+        // Register service worker
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js');
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

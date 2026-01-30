@@ -1,0 +1,23 @@
+{
+  "name": "QuickMail - Temporary Email Service",
+  "short_name": "QuickMail",
+  "description": "Generate free temporary email addresses instantly. Secure, fast disposable email service.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1F2937",
+  "theme_color": "#4F46E5",
+  "orientation": "portrait-primary",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192' fill='%234F46E5'><rect width='192' height='192' rx='24' fill='%23ffffff'/><path d='M48 76v64a12 12 0 0012 12h72a12 12 0 0012-12V76l-42.8 26.4a12 12 0 01-12.4 0L48 76z' fill='%234F46E5'/><path d='M144 52H60a12 12 0 00-12 12v4l48 29.6 48-29.6v-4a12 12 0 00-12-12z' fill='%234F46E5'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' fill='%234F46E5'><rect width='512' height='512' rx='64' fill='%23ffffff'/><path d='M128 204v172a32 32 0 0032 32h192a32 32 0 0032-32V204l-114.1 70.4a32 32 0 01-33.8 0L128 204z' fill='%234F46E5'/><path d='M384 140H160a32 32 0 00-32 32v10.7l128 79 128-79V172a32 32 0 00-32-32z' fill='%234F46E5'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
